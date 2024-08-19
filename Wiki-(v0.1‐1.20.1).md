@@ -57,4 +57,4 @@ If the **Stone Golem** is active when day arrives, it stops all actions, buries 
 
 **Conclusion**
 
-The Stone Golem Mod offers a thrilling mix of strategy, combat, and exploration. With its cleverly disguised stone blocks, powerful enemy encounters, and specialized tools, the mod provides a fresh and exciting challenge for any Minecraft adventurer. Will you survive the night when the stone beneath your feet comes to life?
+The Stone Golem Mod offers a thrilling mix of strategy, combat, and exploration. With its cleverly disguised stone blocks and powerful enemy encounters, the mod provides a fresh and exciting challenge for any Minecraft adventurer. Will you survive the night when the stone beneath your feet comes to life?

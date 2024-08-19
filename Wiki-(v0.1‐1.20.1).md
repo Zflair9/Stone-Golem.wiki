@@ -3,7 +3,7 @@
 
 **Overview**
 
-The Stone Golem Mod adds a new challenging entity and tools to Minecraft, designed to bring danger and excitement to your adventures. The central feature of the mod is the Stone Golem, a powerful creature that disguises itself as an ordinary block but transforms into a formidable foe when disturbed.
+The Stone Golem Mod adds a new challenging entity to Minecraft, designed to bring danger and excitement to your adventures. The central feature of the mod is the Stone Golem, a powerful creature that disguises itself as an ordinary block but transforms into a formidable foe when disturbed.
 
 # 
 

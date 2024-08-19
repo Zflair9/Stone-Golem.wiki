@@ -1,3 +1,5 @@
+![Stone Golem](https://cdn.modrinth.com/data/cached_images/a5685bbd2e4b83225451e10cb01a2fbe583bed31.png)
+
 Stone Golem Mod - GitHub Wiki
 
 **Overview**

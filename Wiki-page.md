@@ -75,7 +75,7 @@ If the **Stone Golem** is active when day arrives, it stops all actions, buries 
 
 - **Recipe:**
 
-![Hammer Recipe](https://files.oaiusercontent.com/file-y095cWafptvFNPIQrZuaMG6t?se=2024-08-19T16%3A59%3A32Z&sp=r&sv=2023-11-03&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3D2024-08-19_18.53.36.png&sig=94hQDcIgSz5zq32OnoNysYUWZokHOBc/1gDY52L91P8%3D)
+![Hammer Recipe](https://files.oaiusercontent.com/file-fSaYdEa8jz3If8ZmBtOfULlJ?se=2024-08-19T18%3A18%3A33Z&sp=r&sv=2023-11-03&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3D2024-08-19_18.53.36.png&sig=qdF%2B/rXItGWyIiTOG0KLtM24npj8i/TxfCnmPfpdpas%3D)
 
 # 
 

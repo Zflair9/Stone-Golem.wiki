@@ -13,7 +13,7 @@ The **Stone Golem Mod** adds a new challenging entity and tools to **Minecraft**
 The **Stone Golem** is a massive and resilient entity with stats and abilities that make it one of the most dangerous foes in the game.
 
 **Stats:**
-- **Health:** 1000 HP
+- **Health:** 1000 HP (500 hearts)
 - **Damage:** 20 (10 hearts)
 - **Armor Protection:** 100
 - **Knockback:** 2

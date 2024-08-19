@@ -70,7 +70,7 @@ If the **Stone Golem** is active when day arrives, it stops all actions, buries 
 **Hammer:**
 
 - **Acquisition:** Crafted via the crafting table.
-- **Damage:** Deals 15 damage to regular entities but a massive 75 damage to the Stone Golem and its minions.
+- **Damage:** Deals 15 damage (7.5 hearts) to regular entities but a massive 75 damage (37.5 hearts) to the Stone Golem and its minions.
 - The **Hammer** is essential for those looking to take down the **Stone Golem** effectively.
 
 - **Recipe:**

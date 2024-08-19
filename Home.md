@@ -73,6 +73,9 @@ If the **Stone Golem** is active when day arrives, it stops all actions, buries 
 - **Damage:** Deals 15 damage to regular entities but a massive 75 damage to the Stone Golem and its minions.
 - The **Hammer** is essential for those looking to take down the **Stone Golem** effectively.
 
+- **Recipe:**
+![Hammer Recipe](https://files.oaiusercontent.com/file-y095cWafptvFNPIQrZuaMG6t?se=2024-08-19T16%3A59%3A32Z&sp=r&sv=2023-11-03&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3D2024-08-19_18.53.36.png&sig=94hQDcIgSz5zq32OnoNysYUWZokHOBc/1gDY52L91P8%3D)
+
 # 
 
 **Strategy & Gameplay**

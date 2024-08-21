@@ -61,7 +61,7 @@ The Stone Golem Mod adds a new challenging entity and tools to Minecraft, design
 **Abilities:**
 
 1. **Projectile Attack:** Fires several stone projectiles at its target.
-2. **Speed Burst:** Gains a temporary speed boost for 100 ticks (2.5 seconds).
+2. **Speed Boost:** Gains a temporary speed boost for 100 ticks (2.5 seconds).
 3. **Minion Summon:** Spawns two smaller minions with the same properties but lower health and higher speed.
 
 * The Stone Golem cycles through these abilities every 300 ticks (7.5 seconds).
